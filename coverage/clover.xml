@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1761841101429" clover="3.2.0">
+  <project timestamp="1761841101429" name="All files">
+    <metrics statements="28" coveredstatements="28" conditionals="6" coveredconditionals="6" methods="8" coveredmethods="8" elements="42" coveredelements="42" complexity="0" loc="28" ncloc="28" packages="1" files="1" classes="1"/>
+    <file name="salesforceCartClient.ts" path="C:\Users\nrjmc\Documents\cart-api\src\salesforceCartClient.ts">
+      <metrics statements="28" coveredstatements="28" conditionals="6" coveredconditionals="6" methods="8" coveredmethods="8"/>
+      <line num="13" count="1" type="stmt"/>
+      <line num="14" count="36" type="stmt"/>
+      <line num="15" count="36" type="stmt"/>
+      <line num="18" count="37" type="stmt"/>
+      <line num="19" count="37" type="stmt"/>
+      <line num="25" count="37" type="stmt"/>
+      <line num="29" count="10138" type="stmt"/>
+      <line num="31" count="49999960" type="stmt"/>
+      <line num="33" count="10136" type="cond" truecount="2" falsecount="0"/>
+      <line num="34" count="4" type="stmt"/>
+      <line num="36" count="10132" type="stmt"/>
+      <line num="39" count="10136" type="stmt"/>
+      <line num="43" count="7" type="stmt"/>
+      <line num="45" count="7" type="stmt"/>
+      <line num="46" count="5" type="stmt"/>
+      <line num="50" count="51" type="stmt"/>
+      <line num="51" count="47" type="stmt"/>
+      <line num="52" count="47" type="stmt"/>
+      <line num="56" count="10196" type="stmt"/>
+      <line num="58" count="10196" type="cond" truecount="2" falsecount="0"/>
+      <line num="59" count="3" type="stmt"/>
+      <line num="62" count="10193" type="stmt"/>
+      <line num="63" count="10193" type="stmt"/>
+      <line num="65" count="10193" type="cond" truecount="2" falsecount="0"/>
+      <line num="66" count="5" type="stmt"/>
+      <line num="67" count="5" type="stmt"/>
+      <line num="70" count="10188" type="stmt"/>
+      <line num="75" count="36" type="stmt"/>
+    </file>
+  </project>
+</coverage>
